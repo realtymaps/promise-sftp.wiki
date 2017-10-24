@@ -1,5 +1,5 @@
 [code]
-var PromiseSftp = require('promise-sftp');
+`var PromiseSftp = require('promise-sftp');
 var fs = require('fs');
 var sftp = new PromiseSftp();
 
@@ -9,5 +9,5 @@ sftp.connect({host: 'hostname', user: 'username', password: 'pass'})
   return sftp.put('foo.txt', 'foo.remote-copy.txt');
 }).then(function () {
   return sftp.end();
-});
+});`
 [code]
