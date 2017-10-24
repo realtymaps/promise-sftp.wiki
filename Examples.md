@@ -1,4 +1,4 @@
-[code]
+[Example 1: Upload file]
 ```
 var PromiseSftp = require('promise-sftp');
 var fs = require('fs');
@@ -12,4 +12,4 @@ sftp.connect({host: 'hostname', user: 'username', password: 'pass'})
   return sftp.end();
 });
 ```
-[code]
+[Example 2]
