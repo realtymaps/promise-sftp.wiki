@@ -1,3 +1,4 @@
+[code]
 var PromiseSftp = require('promise-sftp');
 var fs = require('fs');
 var sftp = new PromiseSftp();
@@ -9,3 +10,4 @@ sftp.connect({host: 'hostname', user: 'username', password: 'pass'})
 }).then(function () {
   return sftp.end();
 });
+[code]
